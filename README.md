@@ -26,13 +26,13 @@ Interests: Pixel‑art UI, minimal design, low‑level concepts
 
 (Coming Soon)
 
-**✉️ Certifications (Including Currently Studying): ✉️**
+**✉️ Certifications ✉️**
 
-**CompTia+ Security (Currently Studying)**
+**CompTia+ Security (Only Test Left)**
 
 <img width="500" height="530" alt="image" src="https://github.com/user-attachments/assets/79d16698-8345-40f9-b81e-b594df0a4891" />
 
-**Harvard CS50 Cybersecurity (Currently Studying)**
+**Harvard CS50 Cybersecurity (Complete)**
 
 <img width="500" height="486" alt="image" src="https://github.com/user-attachments/assets/c4ca1438-c4cc-4990-a74d-fec36d62beef" />
 
